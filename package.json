@@ -1,0 +1,11 @@
+{
+  "name": "personal-profile-page",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "build": "node src/build.js"
+  },
+  "dependencies": { "express": "^5.1.0", "ejs": "^3.1.10" }
+}
