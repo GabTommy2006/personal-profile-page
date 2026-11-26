@@ -55,14 +55,14 @@ module.exports = {
       badge: 'Nhóm 3 người',
       featured: true,
       icon: 'web',
-      url: 'https://github.com/TonyLikeDev/hom_nay_an_gi',
+      url: 'https://github.com/GabTommy2006/hom_nay_an_gi',
       description: 'Ứng dụng web giải quyết nỗi phân vân chọn món mỗi ngày với trải nghiệm gợi ý nhanh và kết nối quán ăn thực tế.',
       highlights: [
         'Quay chọn món ngẫu nhiên và hiển thị các quán có bán món đó',
         'Hỗ trợ tra cứu công thức nấu ăn, đặt món hoặc tìm đường đến quán'
       ],
-      note: 'Lưu ý: Database trên Supabase đã hết hạn ngủ đông (free tier) nên dữ liệu cũ không còn khả dụng.',
-      tags: ['Web App', 'Supabase', 'Gợi ý món ăn']
+      note: 'Lưu ý: Database trên Neon đã hết hạn ngủ đông (free tier) nên dữ liệu cũ không còn khả dụng.',
+      tags: ['Web App', 'Neon', 'Gợi ý món ăn']
     },
     {
       name: 'Wind-to-do',
@@ -162,8 +162,8 @@ module.exports = {
           'Random dish picker that surfaces nearby places serving the chosen meal',
           'Supports looking up recipes, ordering food, or getting directions'
         ],
-        note: 'Note: The free-tier Supabase database has expired after hibernation, so the original dataset is no longer available.',
-        tags: ['Web App', 'Supabase', 'Food Discovery']
+        note: 'Note: The free-tier Neon database has expired after hibernation, so the original dataset is no longer available.',
+        tags: ['Web App', 'Neon', 'Food Discovery']
       },
       {
         name: 'Wind-to-do',
