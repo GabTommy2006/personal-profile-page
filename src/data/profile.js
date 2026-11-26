@@ -61,7 +61,6 @@ module.exports = {
         'Quay chọn món ngẫu nhiên và hiển thị các quán có bán món đó',
         'Hỗ trợ tra cứu công thức nấu ăn, đặt món hoặc tìm đường đến quán'
       ],
-      note: 'Lưu ý: Database trên Neon đã hết hạn ngủ đông (free tier) nên dữ liệu cũ không còn khả dụng.',
       tags: ['Web App', 'Neon', 'Gợi ý món ăn']
     },
     {
@@ -162,7 +161,6 @@ module.exports = {
           'Random dish picker that surfaces nearby places serving the chosen meal',
           'Supports looking up recipes, ordering food, or getting directions'
         ],
-        note: 'Note: The free-tier Neon database has expired after hibernation, so the original dataset is no longer available.',
         tags: ['Web App', 'Neon', 'Food Discovery']
       },
       {
